@@ -20,6 +20,8 @@
 		"defaultRequire": 1
 	},
 	"client": [
+		"ItemRendererMixin",
+		"ModelLoaderMixin",
 		"ParticleManagerMixin",
 		"access.BillboardParticleAccessor"
 	]

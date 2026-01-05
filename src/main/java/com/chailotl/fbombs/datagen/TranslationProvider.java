@@ -41,11 +41,12 @@ public class TranslationProvider extends FabricLanguageProvider {
         translationBuilder.add(FBombsTags.Blocks.VOLUMETRIC_EXPLOSION_IMMUNE, "Volumetric Explosion Immune");
         translationBuilder.add(FBombsTags.Blocks.TRANSMITS_REDSTONE_POWER, "Transmits Redstone Power for Sirens");
         translationBuilder.add(FBombsTags.Fluids.JUICE_THAT_MAKES_YOU_EXPLODE, "Juice That Makes You Explode");
+        translationBuilder.add(FBombsItems.MEGUMINS_HAT.getTranslationKey(), "Megumin's Hat");
 
         FBombsItemGroups.ItemGroupEntry.ALL_GROUPS.forEach(itemGroupEntry -> translationBuilder.add(itemGroupEntry.getTranslationKey(), "FBombs"));
 
         FBombs.streamEntries(Registries.BLOCK).forEach(block -> translationBuilder.add(block, cleanString(block)));
-        FBombs.streamEntries(Registries.ITEM, item -> !(item instanceof BlockItem) && !(item instanceof ExcludeTranslation)).forEach(item -> translationBuilder.add(item, cleanString(item)));
+        FBombs.streamEntries(Registries.ITEM, item -> !(item instanceof BlockItem) && !(item instanceof ExcludeTranslation) && !(item instanceof FBombsItems.MEGUMINS_HAT)).forEach(item -> translationBuilder.add(item, cleanString(item)));
         FBombs.streamEntries(Registries.ENTITY_TYPE).forEach(entityType -> translationBuilder.add(entityType, cleanString(entityType)));
         FBombs.streamEntries(Registries.STATUS_EFFECT).forEach(statusEffect -> translationBuilder.add(statusEffect, cleanString(statusEffect)));
         //FBombs.streamEntries(Registries.FLUID).forEach(fluid -> translationBuilder.add(fluid, cleanString(fluid)));

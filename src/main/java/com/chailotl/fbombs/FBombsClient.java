@@ -24,11 +24,14 @@ import net.minecraft.client.render.RenderLayer;
 import net.minecraft.client.render.block.FluidRenderer;
 import net.minecraft.client.render.block.entity.BlockEntityRendererFactories;
 import net.minecraft.client.render.entity.model.EntityModelLayer;
+import net.minecraft.client.util.ModelIdentifier;
 import net.minecraft.util.Identifier;
 
 public class FBombsClient implements ClientModInitializer {
     public static final EntityModelLayer SIREN_HEAD_BLOCK_ENTITY_LAYER =
             new EntityModelLayer(FBombs.getId("siren_head_block_entity_layer"), "main");
+
+    public static final ModelIdentifier MEGUMINS_HAT_ON_HEAD_MODEL = ModelIdentifier.ofInventoryVariant(FBombs.getId("megumins_hat_on_head"));
 
     @Override
     public void onInitializeClient() {

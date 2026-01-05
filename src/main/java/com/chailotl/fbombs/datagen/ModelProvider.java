@@ -108,6 +108,7 @@ public class ModelProvider extends FabricModelProvider {
             }
             itemModelGenerator.register(item, Models.GENERATED);
         });
+        itemModelGenerator.register(FBombsItems.MEGUMINS_HAT, Models.GENERATED);
         itemModelGenerator.registerArmor(FBombsItems.HAZMAT_HELMET);
         itemModelGenerator.registerArmor(FBombsItems.HAZMAT_CHESTPLATE);
         itemModelGenerator.registerArmor(FBombsItems.HAZMAT_LEGGINGS);
